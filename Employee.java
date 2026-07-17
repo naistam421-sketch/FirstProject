@@ -70,5 +70,6 @@ public class Employee{
 	public void dummy2(){
 		System.out.println("Added to get conflict");
 		System.out.println("haribabu");
+		System.out.println("hari");
 	}
 }
